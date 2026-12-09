@@ -1,7 +1,4 @@
 #include<bits/stdc++.h>
-#define fi first
-#define se second
-#define alle(x) x.begin(), x.end()
 typedef long long ll;
 using namespace std;
 mt19937_64 rng(chrono::steady_clock::now().time_since_epoch().count());
