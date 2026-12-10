@@ -1,18 +1,17 @@
-Mảng check để lưu các điều kiện theo giá trị mid
+check[i]: list of condition have mid = i
 
-Lặp lại log(Q) lần:
-    reset cấu trúc dữ liệu
-    reset mảng check
+loop log_Q times:
+    reset Data Struct
+    reset Check Array
 
-    với mỗi cặp l[i], r[i] mà l[i] < r[i]:
+    loop every i that l[i] < r[i]:
         mid = (l[i] + r[i]) / 2
-        thêm i vào check[mid]
+        push i into check[mid]
 
-    với mỗi cập nhật thứ q:
-        thực hiện cập nhật thứ q vào cấu trúc dữ liệu
-        với mỗi giá trị i thuộc check[q]:
-            // thực hiện kiểm tra trên cấu trúc dữ liệu
-            nếu điều kiện thứ i được thỏa mãn:
+    loop through updates q:
+        update q to Data Struct
+        loop every i inside check[q]:
+            if condition i is satisfied:
                 r[i] = q
-            nếu không:
+            else:
                 l[i] = q + 1
